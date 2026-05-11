@@ -37,8 +37,7 @@ internexercise/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-└── output/
-    └── market_snapshot.pdf
+└── market_snapshot.pdf
 ```
 
 ### File Description
@@ -49,7 +48,7 @@ internexercise/
 - `whatsapp_sender.py`: Uses Playwright to open WhatsApp Web, upload the PDF, and send it to the recipient.
 - `requirements.txt`: Lists the Python dependencies required to run the project.
 - `.gitignore`: Excludes local session files, cache files, and sensitive environment files from GitHub.
-- `output/`: Stores the generated PDF report.
+- `market_snapshot.pdf`: A sample generated PDF report.
 
 ---
 
@@ -223,11 +222,7 @@ The demo shows:
 4. uploading the generated PDF;
 5. sending the PDF successfully through WhatsApp.
 
-Demo video link:
-
-```text
-https://drive.google.com/file/d/1lcUji3gOCy4F4SaY5SeaLbGqNlXUOP0F/view?usp=sharing
-```
+Demo video link:Demo video link: [Watch the demo video](https://drive.google.com/file/d/1lcUji3gOCy4F4SaY5SeaLbGqNlXUOP0F/view?usp=sharing)
 
 ---
 
